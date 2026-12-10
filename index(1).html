@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b10">
+<meta name="description" content="The personal website of Alexander Mohamed Lion — cybersecurity, gaming, photography and more.">
+<title>Geist der Wüste</title>
+<style>
+:root{color-scheme:dark;--bg:#090b10;--panel:#111720;--line:#293241;--muted:#a4adbb;--gold:#c9a96e;--white:#f4f1eb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#273044 0,transparent 48%),var(--bg);color:var(--white);font-family:Georgia,"Times New Roman",serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(900px,calc(100% - 36px));margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:28px 0;border-bottom:1px solid #ffffff14;font:12px Arial,sans-serif}
+.mark{letter-spacing:.24em;color:var(--gold);direction:ltr}
+.nav{color:var(--muted);letter-spacing:.08em}
+main{padding:92px 0 74px;text-align:center}
+.eyebrow,.section-title{font:11px Arial,sans-serif;letter-spacing:.3em;color:var(--gold)}
+h1{font-size:clamp(42px,8vw,78px);font-weight:400;letter-spacing:-.045em;margin:22px 0;direction:ltr}
+.rule{width:54px;height:1px;background:var(--gold);margin:27px auto}
+.intro{max-width:590px;margin:auto;color:#c3c8d1;font:16px/2 Arial,sans-serif}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-block;border:1px solid var(--line);padding:14px 20px;background:#10151d;font:12px Arial,sans-serif;letter-spacing:.08em;transition:.2s}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:#111}
+.btn:hover,.email:hover{transform:translateY(-2px);border-color:var(--gold)}
+section{padding:25px 0 65px;scroll-margin-top:20px}
+.section-title{text-align:center;margin-bottom:22px}
+.card{background:linear-gradient(145deg,#151c27,#0e1219);border:1px solid var(--line);padding:32px;max-width:720px;margin:auto}
+.name{text-align:center;font-size:clamp(25px,4vw,34px);font-weight:400;margin:0 0 25px;letter-spacing:.01em}
+.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.detail{background:#0b1017;border:1px solid #ffffff12;padding:16px 18px;min-width:0}
+.detail-label{display:block;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.detail-value{font:14px/1.6 Arial,sans-serif;color:#e6e8ed}
+.bio{max-width:610px;margin:24px auto 0;text-align:center;color:var(--muted);font:14px/2 Arial,sans-serif}
+.contact-card{max-width:560px;text-align:center;background:linear-gradient(145deg,#151c27,#0e1219);border:1px solid var(--line);padding:30px 22px;margin:auto}
+.contact-card p{margin:0 0 20px;color:var(--muted);font:14px/1.8 Arial,sans-serif}
+.email{display:inline-block;max-width:100%;overflow-wrap:anywhere;border:1px solid var(--line);background:#0b1017;padding:15px 20px;color:var(--gold);font:14px Arial,sans-serif;transition:.2s}
+footer{border-top:1px solid #ffffff14;padding:22px 0 30px;display:flex;justify-content:space-between;flex-wrap:wrap;color:#778190;font:10px Arial,sans-serif;letter-spacing:.12em}
+@media(max-width:560px){main{padding:70px 0 55px}.card{padding:22px}.details{grid-template-columns:1fr}footer{justify-content:center;gap:12px}.nav{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="mark">G D W</div><div class="nav">PERSONAL SPACE · EST. 2026</div></header>
+<main>
+  <div class="eyebrow">A PERSONAL CORNER OF THE WEB</div>
+  <h1>Geist der Wüste</h1>
+  <div class="rule"></div>
+  <p class="intro">Welcome to my personal space — a little corner for my interests, passions, and everything I enjoy exploring.</p>
+  <div class="actions"><a class="btn primary" href="#about">ABOUT ME</a><a class="btn" href="#contact">CONTACT ME</a></div>
+</main>
+<section id="about">
+  <div class="section-title">01 — ABOUT ME</div>
+  <div class="card">
+    <h2 class="name">Alexander Mohamed Lion</h2>
+    <div class="details">
+      <div class="detail"><span class="detail-label">Birth Year</span><span class="detail-value">2007</span></div>
+      <div class="detail"><span class="detail-label">Nationality</span><span class="detail-value">German – Algerian 🇩🇪🇩🇿</span></div>
+      <div class="detail"><span class="detail-label">Occupation</span><span class="detail-value">University Student</span></div>
+      <div class="detail"><span class="detail-label">Field of Study</span><span class="detail-value">Cybersecurity</span></div>
+      <div class="detail" style="grid-column:1/-1"><span class="detail-label">Interests</span><span class="detail-value">Gaming 🎮 · Photography 📷 · Memes 😂 · Technology 💻 · Digital Culture · Exploration</span></div>
+    </div>
+    <p class="bio">I'm a university student interested in technology, cybersecurity, gaming, photography, and internet culture. I enjoy playing video games, capturing moments, discovering new things, and sharing a bit of humor along the way.</p>
+  </div>
+</section>
+<section id="contact">
+  <div class="section-title">02 — CONTACT ME</div>
+  <div class="contact-card">
+    <p>For inquiries, collaborations, or simply getting in touch:</p>
+    <a class="email" href="mailto:mabdelhamid932@gmail.com">mabdelhamid932@gmail.com</a>
+  </div>
+</section>
+<footer><span>GEIST DER WÜSTE</span><span>© 2026 · PERSONAL WEBSITE</span></footer>
+</div>
+</body>
+</html>
