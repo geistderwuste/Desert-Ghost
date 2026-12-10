@@ -37,6 +37,11 @@ section{padding:25px 0 65px;scroll-margin-top:20px}
 .contact-card{max-width:560px;text-align:center;background:linear-gradient(145deg,#151c27,#0e1219);border:1px solid var(--line);padding:30px 22px;margin:auto}
 .contact-card p{margin:0 0 20px;color:var(--muted);font:14px/1.8 Arial,sans-serif}
 .email{display:inline-block;max-width:100%;overflow-wrap:anywhere;border:1px solid var(--line);background:#0b1017;padding:15px 20px;color:var(--gold);font:14px Arial,sans-serif;transition:.2s}
+.social-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.social-link{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:#0b1017;padding:12px 16px;color:#e6e8ed;font:12px Arial,sans-serif;transition:.2s}
+.social-link:hover{transform:translateY(-2px);border-color:var(--gold);color:var(--gold)}
+.social-link svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.social-link.facebook svg{fill:currentColor;stroke:none}
 footer{border-top:1px solid #ffffff14;padding:22px 0 30px;display:flex;justify-content:space-between;flex-wrap:wrap;color:#778190;font:10px Arial,sans-serif;letter-spacing:.12em}
 @media(max-width:560px){main{padding:70px 0 55px}.card{padding:22px}.details{grid-template-columns:1fr}footer{justify-content:center;gap:12px}.nav{font-size:10px}}
 </style>
@@ -70,6 +75,17 @@ footer{border-top:1px solid #ffffff14;padding:22px 0 30px;display:flex;justify-c
   <div class="contact-card">
     <p>For inquiries, collaborations, or simply getting in touch:</p>
     <a class="email" href="mailto:mabdelhamid932@gmail.com">mabdelhamid932@gmail.com</a>
+    <div class="social-links" aria-label="Social media accounts">
+      <a class="social-link" href="https://www.instagram.com/geist_der_wuste?evlk=NG1jOWhvd3o1dm4x" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg>Instagram
+      </a>
+      <a class="social-link" href="https://www.threads.com/@desert__ghost4" target="_blank" rel="noopener noreferrer" aria-label="Threads">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-5.1 0-8-3.4-8-8.8C4 6.5 7.1 3 12 3c4.2 0 6.8 2.4 7.5 6.1M19.5 9.1c-.8-1-2-1.5-3.6-1.5-2.6 0-4.3 1.4-4.3 3.4 0 2 1.7 3.1 4 3.1 2.5 0 4.4-1.4 4.4-3.5 0-2.3-1.2-4.1-3.4-5.2"/></svg>Threads
+      </a>
+      <a class="social-link facebook" href="https://www.facebook.com/share/19UgbSKADh/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.2H7.6V13h2.7v8z"/></svg>Facebook
+      </a>
+    </div>
   </div>
 </section>
 <footer><span>GEIST DER WÜSTE</span><span>© 2026 · PERSONAL WEBSITE</span></footer>
